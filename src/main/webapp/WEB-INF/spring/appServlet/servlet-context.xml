@@ -21,7 +21,9 @@
 		<beans:property name="suffix" value=".jsp" />
 	</beans:bean>
 	
-	<context:component-scan base-package="com.koreait.www" />
+	<context:component-scan base-package="com.koreait.www.controller" />
+	<context:component-scan base-package="com.koreait.www.service" />
+	<context:component-scan base-package="com.koreait.www.repository" />
 	
 	
 	
