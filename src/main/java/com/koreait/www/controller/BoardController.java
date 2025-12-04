@@ -62,12 +62,12 @@ public class BoardController {
 		model.addAttribute("bvo", bvo);
 	}
 
-	// 6. 수정 완료 후 저장 (POST)
+	// 수정 완료 후 저장 (POST)
 	@PostMapping("/modify")
 	public String modify(BoardVO bvo) {
 		log.info(">>> modify data: " + bvo);
 		bsv.modify(bvo);
-		// 수정이 끝나면 '상세 페이지'로 다시 보내서 잘 고쳐졌는지 확인시킴
+		// 수정이 끝나면 '상세 페이지'로 다시 보내서 잘 고쳐졌는지 확인
 		return "redirect:/board/detail?bno=" + bvo.getBno();
 	}
     
