@@ -16,5 +16,11 @@ import lombok.extern.slf4j.Slf4j;
 public class BoardController {
 	
 	private final BoardService bsv;
+	
+	//return destPage와 비슷한 의미 => 내가 가야할 jsp 위치
+	
+	public String register() {
+		return "";
+	}
 
 }
