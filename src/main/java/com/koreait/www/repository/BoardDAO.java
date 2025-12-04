@@ -1,5 +1,11 @@
 package com.koreait.www.repository;
 
-public interface BoardDAO {
+import java.util.List;
+import com.koreait.www.domain.BoardVO;
 
+public interface BoardDAO {
+	int insert(BoardVO bvo);
+	List<BoardVO> getList();
+	BoardVO getDetail(int bno);
+	int update(BoardVO bvo);
 }
